@@ -21,6 +21,8 @@ import sys
 import unittest
 from pathlib import Path
 
+import utils.transport
+import utils.session
 DEFAULT_TIMEOUT = 120
 
 #: Never invoked directly: shared helpers and package markers, not CLIs.

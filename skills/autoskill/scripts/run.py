@@ -172,6 +172,8 @@ def main(argv=None):
     else:
         backend = make_backend(config)
         from sentence_transformers import SentenceTransformer
+import utils.transport
+import utils.session
         model = SentenceTransformer(
             config.get("embeddings", {}).get("model", "sentence-transformers/all-MiniLM-L6-v2")
         )
